@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.fooddeliveryapp"> <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FoodDeliveryApp"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".ui.UserMainScreen.UserMainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AppCompat.Light">
+        </activity>
+
+        <activity
+            android:name=".ui.login.activity_user_login"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.login.activity_register_user"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_manager_ui"
+            android:exported="true" />
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_food_category_stats"
+            android:exported="false" />
+        <activity
+            android:name=".ui.UserMainScreen.PurchasePopup" />
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_view_statistics"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_product_type_stats"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_add_store"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_update_stock"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_add_product"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ui.ManagerMainActivity.activity_remove_product"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ui.UserMainScreen.UserProfile"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+        <activity
+            android:name=".ui.UserMainScreen.FilteringActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.UserMainScreen.StoreProductsActivity"
+            android:exported="false" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

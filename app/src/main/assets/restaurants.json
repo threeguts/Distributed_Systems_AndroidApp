@@ -1,0 +1,190 @@
+{
+  "restaurants": [
+    {
+      "RestaurantName": "Pizza Place1",
+      "Latitude": "37.9932963",
+      "Longitude": "23.733413",
+      "FoodCategory": "Pizzeria",
+      "Stars": "3.4",
+      "NoOfReviews": "25",
+      "RestaurantLogo": "src/main/resources/data/pizza1",
+      "Products": [
+        {
+          "ProductName": "Spaghetti Carbonara",
+          "ProductType": "Pasta",
+          "AvailableAmount": 5000,
+          "Price": "12.99"
+        },
+        {
+          "ProductName": "Peperoni Pizza",
+          "ProductType": "Pizza",
+          "AvailableAmount": 350,
+          "Price": "15.99"
+        },
+        {
+          "ProductName": "Margherita Pizza",
+          "ProductType": "Pizza",
+          "AvailableAmount": 450,
+          "Price": "20.99"
+        }
+      ]
+    },
+    {
+      "RestaurantName": "Burger Bistro",
+      "Latitude": "37.9933763",
+      "Longitude": "23.733493",
+      "FoodCategory": "Burger",
+      "Stars": "4.1",
+      "NoOfReviews": "120",
+      "RestaurantLogo": "src/main/resources/data/burger1",
+      "Products": [
+        {
+          "ProductName": "Cheeseburger",
+          "ProductType": "Burger",
+          "AvailableAmount": 1500,
+          "Price": "8.99"
+        },
+        {
+          "ProductName": "Fries",
+          "ProductType": "Side",
+          "AvailableAmount": 2000,
+          "Price": "3.99"
+        },
+        {
+          "ProductName": "Milkshake",
+          "ProductType": "Drink",
+          "AvailableAmount": 800,
+          "Price": "5.49"
+        },
+        {
+          "ProductName": "Chicken Nuggets",
+          "ProductType": "Side",
+          "AvailableAmount": 1200,
+          "Price": "6.99"
+        }
+      ]
+    },
+    {
+      "RestaurantName": "Freddy Fazbear's Pizzeria",
+      "Latitude": "37.9958963",
+      "Longitude": "23.735913",
+      "FoodCategory": "Pizzeria",
+      "Stars": "3.4",
+      "NoOfReviews": "25",
+      "RestaurantLogo": "src/main/resources/data/pizza1.png",
+      "Products": [
+        {
+          "ProductName": "Spaghetti Carbonara",
+          "ProductType": "Pasta",
+          "AvailableAmount": 5000,
+          "Price": "12.99"
+        },
+        {
+          "ProductName": "Special Pizza",
+          "ProductType": "Pizza",
+          "AvailableAmount": 350,
+          "Price": "15.99"
+        },
+        {
+          "ProductName": "Margherita Pizza",
+          "ProductType": "Pizza",
+          "AvailableAmount": 450,
+          "Price": "20.99"
+        }
+      ]
+    },
+    {
+      "RestaurantName": "Sushi World",
+      "Latitude": "34.052235",
+      "Longitude": "-118.243683",
+      "FoodCategory": "Japanese",
+      "Stars": "4.6",
+      "NoOfReviews": "150",
+      "RestaurantLogo": "src/main/resources/data/sushi1.png",
+      "Products": [
+        {
+          "ProductName": "California Roll",
+          "ProductType": "Roll",
+          "AvailableAmount": 800,
+          "Price": "10.99"
+        },
+        {
+          "ProductName": "Miso Soup",
+          "ProductType": "Soup",
+          "AvailableAmount": 450,
+          "Price": "4.50"
+        },
+        {
+          "ProductName": "Salmon Sashimi",
+          "ProductType": "Sashimi",
+          "AvailableAmount": 350,
+          "Price": "15.99"
+        }
+      ]
+    },
+    {
+      "RestaurantName": "Taco Town",
+      "Latitude": "34.073900",
+      "Longitude": "-118.245200",
+      "FoodCategory": "Mexican",
+      "Stars": "4.0",
+      "NoOfReviews": "95",
+      "RestaurantLogo": "src/main/resources/data/taco1.png",
+      "Products": [
+        {
+          "ProductName": "Shrimp Tacos",
+          "ProductType": "Taco",
+          "AvailableAmount": 1200,
+          "Price": "2.99"
+        },
+        {
+          "ProductName": "Beef Burrito",
+          "ProductType": "Burrito",
+          "AvailableAmount": 800,
+          "Price": "3.99"
+        },
+        {
+          "ProductName": "Vegetarian Quesadilla",
+          "ProductType": "Quesadilla",
+          "AvailableAmount": 600,
+          "Price": "1.99"
+        },
+        {
+          "ProductName": "Guacamole",
+          "ProductType": "Side",
+          "AvailableAmount": 1000,
+          "Price": "3.99"
+        }
+      ]
+    },
+    {
+      "RestaurantName": "Pasta Palace",
+      "Latitude": "34.044321",
+      "Longitude": "-118.244876",
+      "FoodCategory": "Italian",
+      "Stars": "2.3",
+      "NoOfReviews": "75",
+      "RestaurantLogo": "src/main/resources/data/pasta1.png",
+      "Products": [
+        {
+          "ProductName": "Spaghetti Bolognese",
+          "ProductType": "Pasta",
+          "AvailableAmount": 500,
+          "Price": "14.99"
+        },
+        {
+          "ProductName": "Lasagna",
+          "ProductType": "Pasta",
+          "AvailableAmount": 300,
+          "Price": "18.99"
+        },
+        {
+          "ProductName": "Caprese Salad",
+          "ProductType": "Salad",
+          "AvailableAmount": 250,
+          "Price": "9.99"
+        }
+      ]
+    }
+  ]
+}

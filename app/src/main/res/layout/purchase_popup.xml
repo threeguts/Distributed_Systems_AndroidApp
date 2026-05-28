@@ -1,0 +1,113 @@
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="#80000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:orientation="vertical"
+        android:background="@drawable/popupbg"
+        android:padding="24dp"
+        android:elevation="8dp"
+        android:layout_centerInParent="true">
+
+        <TextView
+            android:id="@+id/Purchase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Purchase Successful"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textColor="@android:color/black"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/FailMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="We're preparing your order."
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:textColor="@android:color/darker_gray"
+            android:paddingBottom="20dp" />
+
+        <TextView
+            android:id="@+id/PurchaseMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Soon it will be at your door."
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:textColor="@android:color/darker_gray"
+            android:paddingBottom="24dp" />
+
+        <!-- Row of 5 stars -->
+        <LinearLayout
+            android:id="@+id/starContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingBottom="24dp">
+
+            <ImageButton
+                android:id="@+id/star1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@android:drawable/btn_star_big_off"
+                android:contentDescription="Star 1" />
+
+            <ImageButton
+                android:id="@+id/star2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@android:drawable/btn_star_big_off"
+                android:contentDescription="Star 2"
+                android:layout_marginStart="0dp" />
+
+            <ImageButton
+                android:id="@+id/star3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@android:drawable/btn_star_big_off"
+                android:contentDescription="Star 3"
+                android:layout_marginStart="0dp" />
+
+            <ImageButton
+                android:id="@+id/star4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@android:drawable/btn_star_big_off"
+                android:contentDescription="Star 4"
+                android:layout_marginStart="0dp" />
+
+            <ImageButton
+                android:id="@+id/star5"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@android:drawable/btn_star_big_off"
+                android:contentDescription="Star 5"
+                android:layout_marginStart="0dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/goBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Go Back"
+            android:layout_gravity="center"
+            android:textColor="@android:color/black"
+            android:paddingLeft="24dp"
+            android:paddingRight="24dp" />
+    </LinearLayout>
+</RelativeLayout>
